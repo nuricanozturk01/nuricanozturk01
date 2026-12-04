@@ -106,6 +106,22 @@ An open-source desktop tool for capturing, annotating, pinning, and recording yo
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+### <img src="https://raw.githubusercontent.com/nuricanozturk01/mahzen-term/master/images/icon.png" width="30" height="30" alt="" /> &nbsp; MahzenTerm
+
+A fast native terminal with an editor, file explorer, browser and DevOps panels in one window.
+
+`Rust` &nbsp; `Terminal` &nbsp; `Open Source`
+
+<a href="https://github.com/nuricanozturk01/mahzen-term">
+  <img src="https://img.shields.io/badge/Explore-MahzenTerm-059669?style=flat-square&logo=github&logoColor=white" alt="Explore MahzenTerm on GitHub" />
+</a>
+
+</td>
+<td width="50%" valign="top"></td>
+</tr>
 </table>
 
 <br />
