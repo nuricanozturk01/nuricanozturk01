@@ -1,6 +1,6 @@
 <div align="center">
 
-# Nuri Can OZTURK
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:58A6FF&height=200&section=header&text=Nuri%20Can%20OZTURK&fontSize=44&fontColor=FFFFFF&fontAlignY=36&desc=Backend%20%C2%B7%20Infrastructure%20%C2%B7%20Developer%20Tools&descSize=16&descAlignY=57" width="100%" alt="Nuri Can OZTURK: Backend, Infrastructure, Developer Tools" />
 
 <img
   src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&height=45&lines=Backend+Developer;Building+Developer+Tools;Exploring+Distributed+Systems;Turning+Ideas+into+Products"
@@ -24,11 +24,13 @@ that turn ideas into software people can use.
   <img src="https://img.shields.io/badge/Buy_Me_a_Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy Me a Coffee" />
 </a>
 
+<br /><br />
+
+[About](#%E2%80%8D-about-me) &nbsp;•&nbsp; [Projects](#-projects) &nbsp;•&nbsp; [Extensions](#-chrome-extensions) &nbsp;•&nbsp; [Stack](#%EF%B8%8F-technology-stack) &nbsp;•&nbsp; [Connect](#-lets-connect)
+
 </div>
 
 <br />
-
----
 
 ## 👨‍💻 About Me
 
@@ -38,18 +40,30 @@ I primarily work with **Java and Spring Boot**. I'm interested in how systems co
 
 I enjoy building things from the ground up—whether that's a message broker, a Git platform, or a small tool that makes everyday work easier.
 
-```text
-  Backend            APIs, services, and business systems
-  Infrastructure     Messaging, deployment, and observability
-  Developer tools    Practical tools for everyday workflows
-  Product building   From an idea to something people can use
-```
+| ⚙️ Backend | ☁️ Infrastructure | 🧰 Developer Tools | 🚀 Product Building |
+| :---: | :---: | :---: | :---: |
+| APIs, services and business systems | Messaging, deployment and observability | Practical tools for everyday workflows | From an idea to something people can use |
 
 <br />
 
 ## 🚀 Projects
 
 <table>
+<tr>
+<td colspan="2" align="center">
+
+### <img src="https://raw.githubusercontent.com/nuricanozturk01/mahzen-term/master/images/icon.png" width="36" height="36" alt="" /> &nbsp; MahzenTerm
+
+A fast native terminal with an editor, file explorer, browser and DevOps panels in one window.
+
+`Rust` &nbsp; `Terminal` &nbsp; `Open Source`
+
+<a href="https://github.com/nuricanozturk01/mahzen-term">
+  <img src="https://img.shields.io/badge/Explore-MahzenTerm-D97706?style=flat-square&logo=github&logoColor=white" alt="Explore MahzenTerm on GitHub" />
+</a>
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
@@ -105,22 +119,6 @@ An open-source desktop tool for capturing, annotating, pinning, and recording yo
 </a>
 
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### <img src="https://raw.githubusercontent.com/nuricanozturk01/mahzen-term/master/images/icon.png" width="30" height="30" alt="" /> &nbsp; MahzenTerm
-
-A fast native terminal with an editor, file explorer, browser and DevOps panels in one window.
-
-`Rust` &nbsp; `Terminal` &nbsp; `Open Source`
-
-<a href="https://github.com/nuricanozturk01/mahzen-term">
-  <img src="https://img.shields.io/badge/Explore-MahzenTerm-059669?style=flat-square&logo=github&logoColor=white" alt="Explore MahzenTerm on GitHub" />
-</a>
-
-</td>
-<td width="50%" valign="top"></td>
 </tr>
 </table>
 
@@ -190,8 +188,16 @@ Have an idea, feedback, or a project you'd like to discuss? Feel free to reach o
 
 **Build. Learn. Improve. Repeat.**
 
-[Website](https://nuricanozturk.com) &nbsp;·&nbsp;
-[LinkedIn](https://www.linkedin.com/in/nuricanozturk/) &nbsp;·&nbsp;
-[Buy Me a Coffee](https://www.buymeacoffee.com/nuricanozturk)
+<a href="https://nuricanozturk.com">
+  <img src="https://img.shields.io/badge/Website-181717?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
+</a>
+<a href="https://www.linkedin.com/in/nuricanozturk/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="https://www.buymeacoffee.com/nuricanozturk">
+  <img src="https://img.shields.io/badge/Buy_Me_a_Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy Me a Coffee" />
+</a>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:58A6FF,50:1F6FEB,100:0D1117&height=110&section=footer" width="100%" alt="" />
 
 </div>
