@@ -132,6 +132,7 @@ Small tools built to make browsing and development more convenient.
 | :--- | :--- | :---: |
 | **Tab Memory Saver** | Puts inactive tabs to sleep to free up memory. | [View ↗](https://chromewebstore.google.com/detail/tab-memory-saver/gahcbcbgbaddacnpgcpmkekpfegphoin) |
 | **MD Explorer** | Browse Markdown files with syntax highlighting, Mermaid diagrams, and a table of contents. | [View ↗](https://chromewebstore.google.com/detail/md-explorer/ejhlhcpmfchmhmndidjilmcnielgbide) |
+| **Inhouse – Offline PDF & Image Tools** | Merge, sign, compress and redact PDFs, PDF⇄Word, OCR, remove backgrounds. Files never leave your computer. | [View ↗](https://chromewebstore.google.com/detail/inhouse-%E2%80%93-offline-pdf-ve/fdjpflbepcggggpfjoacfdcmhmmhdmnj) |
 
 <a href="https://chromewebstore.google.com/search/canozturk309">
   <img src="https://img.shields.io/badge/More_on-Chrome_Web_Store-4285F4?style=flat-square&logo=googlechrome&logoColor=white" alt="More on Chrome Web Store" />
